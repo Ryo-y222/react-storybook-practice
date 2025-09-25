@@ -1,0 +1,97 @@
+.container {
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.albumGrid {
+  display: grid;
+  /* grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); */
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.albumCard {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.albumCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.albumImage {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.albumTitle {
+  padding: 10px;
+  font-size: 0.9rem;
+  color: #333;
+  word-break: break-word;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.pageItem {
+  margin: 0 5px;
+}
+
+.pageLink {
+  padding: 5px 10px;
+  border: 1px solid #3d4070;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  color: #3d4070;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.pageLink:hover {
+  background-color: #3d4070;
+  color: white;
+}
+
+.active .pageLink {
+  background-color: #3d4070;
+  color: white;
+}
+
+.paginationWrapper {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.infoText {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #555;
+  text-align: right;
+}
+
+.filterInput {
+  margin-bottom: 20px;
+  padding: 8px 12px;
+  width: 100%;
+  max-width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
